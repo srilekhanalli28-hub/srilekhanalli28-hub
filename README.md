@@ -1,17 +1,11 @@
 <div align="center">
 
-```
-░██████╗██████╗░██╗██╗░░░░░███████╗██╗░░██╗██╗░░██╗░█████╗░
-██╔════╝██╔══██╗██║██║░░░░░██╔════╝██║░██╔╝██║░░██║██╔══██╗
-╚█████╗░██████╔╝██║██║░░░░░█████╗░░█████═╝░███████║███████║
-░╚═══██╗██╔══██╗██║██║░░░░░██╔══╝░░██╔═██╗░██╔══██║██╔══██║
-██████╔╝██║░░██║██║███████╗███████╗██║░╚██╗██║░░██║██║░░██║
-╚═════╝░╚═╝░░╚═╝╚═╝╚══════╝╚══════╝╚═╝░░╚═╝╚═╝░░╚═╝╚═╝░░╚═╝
-```
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/18bb9606-6638-4cea-9d88-ec43f89013f1" />
+
 
 ### ☠ *"Data shall not hide from those who dare to seek it"* ☠
 
-<img src="https://readme-typing-svg.demolab.com?font=Crimson+Text&size=22&pause=1000&color=C0392B&center=true&vCenter=true&width=600&lines=Data+Analyst+%7C+Python+%7C+SQL+%7C+Power+BI;Conjuring+insights+from+raw+chaos...;75%2C000%2B+records+cannot+hide+from+me;87%25+accuracy+%E2%80%94+the+dark+models+do+not+lie" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Crimson+Text&size=16&pause=1000&color=C0392B&center=true&vCenter=true&width=420&lines=Data+Analyst+%7C+Python+%7C+SQL+%7C+Power+BI;Conjuring+insights+from+raw+chaos...;75%2C000%2B+records+cannot+hide+from+me;87%25+accuracy+%E2%80%94+the+dark+models+do+not+lie" alt="Typing SVG" />
 
 </div>
 
@@ -133,11 +127,7 @@ analyst = {
 
 ## 💀 &nbsp; GitHub Stats &nbsp; 💀
 
-<img src="https://github-readme-stats.vercel.app/api?username=srilekhanalli28-hub&show_icons=true&theme=blood_dark&title_color=c0392b&icon_color=8b0000&text_color=9a3030&bg_color=0a0000&border_color=4a0000&hide_border=false" alt="GitHub Stats" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=srilekhanalli28-hub&theme=dark&background=0a0000&ring=c0392b&fire=8b0000&currStreakLabel=c0392b&sideLabels=9a3030&currStreakNum=c0392b&sideNums=9a3030&border=4a0000" alt="GitHub Streak" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srilekhanalli28-hub&layout=compact&theme=blood_dark&title_color=c0392b&text_color=9a3030&bg_color=0a0000&border_color=4a0000" alt="Top Languages" />
 
 </div>
 
